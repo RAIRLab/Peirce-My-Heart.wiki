@@ -1,0 +1,2 @@
+## I Don't Like Rules!
+Too bad! [Rules of inference](https://en.wikipedia.org/wiki/Rule_of_inference) are relations that unambiguously dictate how statements are manipulated in a logic. They help you reach useful conclusions about some statement's truth.
