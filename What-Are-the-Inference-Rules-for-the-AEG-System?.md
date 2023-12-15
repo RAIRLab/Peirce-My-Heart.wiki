@@ -27,7 +27,7 @@ Let's look at this truth table now (Peirce My Heart team cannot legally be held 
 
 ![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/74554110-2feb-477b-8822-f5e42eb01abb)
 
-Note that A ∧ A evaluates to the same truth value that A does. Adding or removing A ∧ A does not affect the truth of the statement.
+Note that A ∧ A evaluates to the same truth value that A does. Adding or removing A ∧ A does not affect the truth of the statement, because A still became a conjunct with its negation, which, since all statement forms are conjuncts here, and one of them evaluates to **False**, the entire statement must evaluate to **False**.
 
 Now, consider this next AEG. We have two different atoms here.
 
