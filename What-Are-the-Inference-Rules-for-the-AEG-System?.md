@@ -65,11 +65,8 @@ And its truth table.
 
 Note that, similar to the previous AEG with only A for atoms, we have also come to the same situation where we have some statement and its negation as conjuncts.
 
-(work on this more)
-
-If you have no intention of digesting a couple textbooks, trust that the patterns holds here. 
-
-
+If you have no intention of digesting a couple textbooks, trust that the patterns holds here. Adding or removing this negated conjunct does not affect the evaluation of the AEG as a whole, so we may add and remove them as we please, as a valid inference rule.
+(this probably needs work)
 
 ## Insertion
 To be written...
