@@ -1,1 +1,0 @@
-A web application for modeling Charles Peirce's Alpha Existential Graph System. In development for The State University of New York at Albany Capstone Course ICSI-499. Sponsored by James Oswald (RAIR Lab)
