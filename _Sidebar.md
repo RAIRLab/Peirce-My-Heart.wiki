@@ -4,7 +4,7 @@
 
 [What Are the Inference Rules for the AEG System?](https://github.com/RAIRLab/Peirce-My-Heart/wiki/What-Are-the-Inference-Rules-for-the-AEG-System%3F)
 
-How Do I Operate Peirce My Heart?
+[How Do I Operate Peirce My Heart?](https://github.com/RAIRLab/Peirce-My-Heart/wiki/How-Do-I-Operate-Peirce-My-Heart%3F)
 
 [How Do I Know if My Proof Is Valid?](https://github.com/RAIRLab/Peirce-My-Heart/wiki/How-Do-I-Know-if-My-Proof-Is-Valid%3F)
 
