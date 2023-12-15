@@ -8,7 +8,7 @@ How Does Peirce My Heart Implement AEGs?
 
 [How Do I Know if My Proof Is Valid?](https://github.com/RAIRLab/Peirce-My-Heart/wiki/How-Do-I-Know-if-My-Proof-Is-Valid%3F)
 
-Are There Other Kinds of Existential Graphs?(https://github.com/RAIRLab/Peirce-My-Heart/wiki/Are-There-Other-Kinds-of-Existential-Graphs%3F#yes)
+[Are There Other Kinds of Existential Graphs?](https://github.com/RAIRLab/Peirce-My-Heart/wiki/Are-There-Other-Kinds-of-Existential-Graphs%3F#yes)
 
 ## About Peirce My Heart's Internals (For Developers)
 
