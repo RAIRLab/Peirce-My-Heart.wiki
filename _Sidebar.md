@@ -1,4 +1,4 @@
-**About EGs and Peirce My Heart** (For Users)
+## About EGs and Peirce My Heart (For Users)
 
 [What Is an AEG?](https://github.com/RAIRLab/Peirce-My-Heart/wiki/What-Is-an-AEG%3F) (Start Here!)
 
@@ -10,7 +10,7 @@ How Does Peirce My Heart Implement AEGs?
 
 Are There Other Kinds of Existential Graphs?
 
-**About Peirce My Heart's Internals** (For Developers)
+##About Peirce My Heart's Internals (For Developers)
 
 How Is Peirce My Heart Organized?
 
