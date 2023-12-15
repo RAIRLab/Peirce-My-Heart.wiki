@@ -9,7 +9,7 @@ Since A and ¬(¬A) evaluate to the same truth values for the same assignment of
 We can introduce double cuts and delete them! 
 
 ## Iterating and Deiterating Atoms
-
+Iteration states that you may copy one atom and paste it anywhere inside the same AEG, but not outside. Likewise, Deiteration states that you may delete an atom so long as that atom is also in a shallower cut level of the same AEG.
 
 This rule is difficult to wrap your head around. Consider the following AEG.
 
