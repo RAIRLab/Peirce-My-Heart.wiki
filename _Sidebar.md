@@ -10,7 +10,7 @@ How Does Peirce My Heart Implement AEGs?
 
 Are There Other Kinds of Existential Graphs?
 
-##About Peirce My Heart's Internals (For Developers)
+## About Peirce My Heart's Internals (For Developers)
 
 How Is Peirce My Heart Organized?
 
