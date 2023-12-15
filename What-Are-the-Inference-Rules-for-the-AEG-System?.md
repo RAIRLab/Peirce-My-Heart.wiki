@@ -31,15 +31,7 @@ Iteration also allows you to iterate an atom at a deeper cut level, however. Con
 
 And its truth table.
 
-A | ¬A | B | A ∧ B | A ∧ B ∧ ¬A | ¬(A ∧ B ∧ ¬A)
-
-T |  F | T |   T   |     F      |       T
-
-F |  T | F |   F   |     F      |       T
-
-T |  F | F |   F   |     F      |       T
-
-F |  T | T |   F   |     F      |       T
+![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/ae47f43e-819d-421a-b7bb-0b5246d36e90)
 
 Let us now look at another valid use of Iteration. Again, we have used the Iteration inference rule in Proof Mode to produce this graph.
 
@@ -47,15 +39,7 @@ Let us now look at another valid use of Iteration. Again, we have used the Itera
 
 And its truth table.
 
-A | ¬A | B | A ∧ B | ¬(A ∧ B) | A ∧ B ∧ ¬(A ∧ B) | ¬(A ∧ B ∧ ¬(A ∧ B))
-
-T |  F | T |   T   |     F    |         F        |         T
-
-F |  T | F |   F   |     T    |         F        |         T
-
-T |  F | F |   F   |     T    |         F        |         T
-
-F |  T | T |   F   |     T    |         F        |         T
+![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/d6b83d28-16c5-4ebd-8a75-cc892e704d9e)
 
 
 (work on this more)
