@@ -1,6 +1,6 @@
 ## About EGs and Peirce My Heart (For Users)
 
-[What Is an AEG?](https://github.com/RAIRLab/Peirce-My-Heart/wiki/What-Is-an-AEG%3F) (Start Here!)
+[What Is an AEG?](https://github.com/RAIRLab/Peirce-My-Heart/wiki/What-Is-an-AEG%3F) (Users, Start Here!)
 
 [What Are the Inference Rules for the AEG System?](https://github.com/RAIRLab/Peirce-My-Heart/wiki/What-Are-the-Inference-Rules-for-the-AEG-System%3F)
 
@@ -12,7 +12,7 @@ How Does Peirce My Heart Implement AEGs?
 
 ## About Peirce My Heart's Internals (For Developers)
 
-How Is Peirce My Heart Organized?
+How Is Peirce My Heart Organized? (Devs, Start Here!)
 
 How Is the Source Code Organized?
 
