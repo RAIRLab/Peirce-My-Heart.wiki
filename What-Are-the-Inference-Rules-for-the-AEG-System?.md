@@ -14,7 +14,9 @@ This rule is difficult to wrap your head around. Consider the following AEG.
 With what we've explained so far, this corresponds to, in propositional calculus, ¬(A ∧ ¬A). This truth table looks like the following.
 
 A | ¬A | A ∧ ¬A | ¬(A ∧ ¬A)
+
 T |  F |   F    |     T
+
 F |  T |   F    |     T
 
 Now, consider this next AEG. It was the same as the above AEG, but the Iteration inference rule was applied, in Proof Mode, to the outermost A atom. 
@@ -24,7 +26,9 @@ Now, consider this next AEG. It was the same as the above AEG, but the Iteration
 Let's look at this truth table now (Peirce My Heart team cannot legally be held responsible for any traumatic flashbacks.)
 
 A | ¬A | A ∧ A | A ∧ ¬A | A ∧ A ∧ ¬A  | ¬(A ∧ A ∧ ¬A)
+
 T |  F |   T   |   F    |     F       |       T
+
 F |  T |   F   |   F    |     F       |       T
 
 Note that A ∧ A evaluates to the same truth value that A does. Adding or removing A ∧ A does not affect the truth of the statement.
@@ -36,9 +40,13 @@ Iteration also allows you to iterate an atom at a deeper cut level, however. Con
 And its truth table.
 
 A | ¬A | B | A ∧ B | A ∧ B ∧ ¬A | ¬(A ∧ B ∧ ¬A)
+
 T |  F | T |   T   |     F      |       T
+
 F |  T | F |   F   |     F      |       T
+
 T |  F | F |   F   |     F      |       T
+
 F |  T | T |   F   |     F      |       T
 
 Let us now look at another valid use of Iteration. Again, we have used the Iteration inference rule in Proof Mode to produce this graph.
@@ -48,13 +56,17 @@ Let us now look at another valid use of Iteration. Again, we have used the Itera
 And its truth table.
 
 A | ¬A | B | A ∧ B | ¬(A ∧ B) | A ∧ B ∧ ¬(A ∧ B) | ¬(A ∧ B ∧ ¬(A ∧ B))
+
 T |  F | T |   T   |     F    |         F        |         T
+
 F |  T | F |   F   |     T    |         F        |         T
+
 T |  F | F |   F   |     T    |         F        |         T
+
 F |  T | T |   F   |     T    |         F        |         T
 
 
-
+(work on this more)
 
 If you have no intention of digesting a couple textbooks, trust that the patterns holds here. 
 
