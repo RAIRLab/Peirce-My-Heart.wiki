@@ -1,5 +1,5 @@
 ## What are these things?
-[Alpha Existential Graphs (AEGs)](https://en.wikipedia.org/wiki/Existential_graph#Alpha) are isomorphic to statements in propositional calculus. They are diagrammatic, and while [Charles Peirce](https://en.wikipedia.org/wiki/Charles_Sanders_Peirce#Mathematics)'s design involves fewer symbols, fewer primitive connectives and fewer steps necessary for proofs as a consequence of more inference rules, the AEG system is able to reach all the same conclusions as propositional calculus.
+[Alpha Existential Graphs (AEGs)](https://en.wikipedia.org/wiki/Existential_graph#Alpha) are isomorphic to statements in propositional calculus. They are diagrammatic, and while [Charles Peirce](https://en.wikipedia.org/wiki/Charles_Sanders_Peirce#Mathematics)'s design involves fewer symbols, fewer primitive connectives and fewer steps necessary for proofs as a consequence of containing more inference rules, the AEG system is able to reach all the same conclusions as propositional calculus.
 
 ## What does this mean?
 [Propositional calculus](https://en.wikipedia.org/wiki/Propositional_calculus), also called propositional logic, is a branch of mathematics concerning how to transform statements in order to determine their truth or falsity. 
