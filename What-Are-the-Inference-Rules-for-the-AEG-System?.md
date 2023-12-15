@@ -13,11 +13,7 @@ This rule is difficult to wrap your head around. Consider the following AEG.
 
 With what we've explained so far, this corresponds to, in propositional calculus, ¬(A ∧ ¬A). This truth table looks like the following.
 
-A | ¬A | A ∧ ¬A | ¬(A ∧ ¬A)
-
-T |  F |   F    |     T
-
-F |  T |   F    |     T
+![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/e8cb2130-3e1c-4f45-9828-e819ced8d69b)
 
 Now, consider this next AEG. It was the same as the above AEG, but the Iteration inference rule was applied, in Proof Mode, to the outermost A atom. 
 
@@ -25,11 +21,7 @@ Now, consider this next AEG. It was the same as the above AEG, but the Iteration
 
 Let's look at this truth table now (Peirce My Heart team cannot legally be held responsible for any traumatic flashbacks.)
 
-A | ¬A | A ∧ A | A ∧ ¬A | A ∧ A ∧ ¬A  | ¬(A ∧ A ∧ ¬A)
-
-T |  F |   T   |   F    |     F       |       T
-
-F |  T |   F   |   F    |     F       |       T
+![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/74554110-2feb-477b-8822-f5e42eb01abb)
 
 Note that A ∧ A evaluates to the same truth value that A does. Adding or removing A ∧ A does not affect the truth of the statement.
 
