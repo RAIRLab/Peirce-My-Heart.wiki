@@ -29,7 +29,25 @@ Let's look at this truth table now (Peirce My Heart team cannot legally be held 
 
 Note that A ∧ A evaluates to the same truth value that A does. Adding or removing A ∧ A does not affect the truth of the statement.
 
-Iteration also allows you to iterate an atom at a deeper cut level, however. Consider this following AEG, now.
+Now, consider this next AEG. We have two different atoms here.
+
+![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/dcde7186-ee3d-42cd-8740-fa9cbecb7500)
+
+And its truth table. Note that an empty cut surrounding The Sheet, which is by itself always **True**, means that we are negating truth, and so is always **False**. 
+
+![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/bd636b58-29cf-440a-94ac-77a9bda6b220)
+
+Consider this valid use of Iteration in Proof Mode on the above AEG, now.
+
+![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/1ffc9307-4de5-4f67-879b-baabc52dd575)
+
+And its truth table.
+
+![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/c470163f-6eb0-4918-b6d1-e1001eddada3)
+
+We reached a step where a statement letter and its negation are conjuncts again, as we did in the previous AEG.
+
+Consider this following AEG, now.
 
 ![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/08ab2c19-57c2-4811-ac34-d994deaab070)
 
