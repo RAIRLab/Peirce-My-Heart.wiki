@@ -4,6 +4,9 @@ In development for The State University of New York at Albany Capstone Course IC
 
 ## Contributors (Fall 2023)
 **Subrina Huda**
+
 **Dawn Moore**
+
 **Ryan Reilly**
+
 **Anusha Tiwari**
