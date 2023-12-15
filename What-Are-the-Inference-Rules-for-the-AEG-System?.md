@@ -45,6 +45,7 @@ And its truth table.
 
 ![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/d6b83d28-16c5-4ebd-8a75-cc892e704d9e)
 
+Note that, similar to the previous AEG with only A for atoms, we have also come to the same situation where we have some statement and its negation as conjuncts.
 
 (work on this more)
 
