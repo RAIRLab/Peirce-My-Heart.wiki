@@ -33,7 +33,7 @@ Now, consider this next AEG. We have two different atoms here.
 
 ![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/24b6ee3a-a7b9-4603-a5ab-6eeeb5ced430)
 
-And its truth table. Note that an empty cut surrounding The Sheet, which is by itself always **True**, means that we are negating truth, and so is always **False**. 
+And its truth table. Note that an empty cut surrounding The Sheet, which is by itself always **True**, means that we are negating truth, which is always **False**. 
 
 ![image](https://github.com/RAIRLab/Peirce-My-Heart/assets/101666694/bd636b58-29cf-440a-94ac-77a9bda6b220)
 
