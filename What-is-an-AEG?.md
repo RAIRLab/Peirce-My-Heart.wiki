@@ -15,10 +15,10 @@ Since any statement's truth or falsity in propositional logic can be determined 
 These are the statement letters in this system and can take either **True** or **False** as truth values. They may be any one upper or lower case letter of the English alphabet. You may affectionately refer to them as "little guys."
 
 ## The Cut
-These are the negation connectives in this system, and they take the form of ellipses. Any atom or cut contained within a cut is considered to be negated. Note that cuts may be contained within other cuts. You may, then, an atom's or cut's depth as a zero-indexed "cut level."
+These are the negation connectives in this system, and they take the form of ellipses. Any atom or cut contained within a cut is considered to be negated. Note that cuts may be contained within other cuts. You may, then, describe an atom's or cut's depth in an AEG as a zero-indexed "cut level."
 
 ## The Sheet of Assertion
-Since Peirce developed this system when a computer was an occupation a piece of paper, chalkboard, or otherwise large, writable space was intended to be the [universe](https://en.wikipedia.org/wiki/Universe_(mathematics)#In_a_specific_context). We use the HTML canvas. Atoms and cuts placed on The Sheet, in the same cut level, are considered in conjunction with each other.
+Since Peirce developed this system when a computer was an occupation, a piece of paper, chalkboard, or otherwise large, writable space was intended to be the [universe](https://en.wikipedia.org/wiki/Universe_(mathematics)#In_a_specific_context). We use the HTML canvas. Atoms and cuts placed on The Sheet, in the same cut level, are considered in conjunction with each other.
 
 Atoms and cuts placed on The Sheet are considered to be in cut level zero.
 
