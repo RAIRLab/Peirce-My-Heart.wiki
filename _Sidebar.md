@@ -18,6 +18,6 @@ How Are the Tests Organized?
 
 How Can I Contribute?
 
-## Misc
+## Misc (For Nerds)
 
 [Are There Other Kinds of Existential Graphs?](https://github.com/RAIRLab/Peirce-My-Heart/wiki/Are-There-Other-Kinds-of-Existential-Graphs%3F#yes)
