@@ -1,3 +1,5 @@
+[Main Wiki Page](https://github.com/RAIRLab/Peirce-My-Heart/wiki)
+
 ## About EGs and Peirce My Heart (For Users)
 
 [What Is an AEG?](https://github.com/RAIRLab/Peirce-My-Heart/wiki/What-Is-an-AEG%3F) (Users, Start Here!)
