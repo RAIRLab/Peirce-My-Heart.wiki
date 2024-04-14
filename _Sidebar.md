@@ -16,7 +16,7 @@ How Is the Source Code Organized?
 
 How Are the Tests Organized?
 
-How Can I Contribute?
+[How Can I Contribute?](https://github.com/RAIRLab/Peirce-My-Heart/wiki/How-Can-I-Contribute%3F)
 
 ## Misc (For Nerds)
 
